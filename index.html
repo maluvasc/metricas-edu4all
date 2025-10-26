@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Edu4all - Uso de Inteligência Artificial</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+        .page-background {
+            background-color: #f0f4f8;
+        }
+        /* Custom scrollbar */
+        .custom-scrollbar::-webkit-scrollbar {
+            width: 6px;
+        }
+        .custom-scrollbar::-webkit-scrollbar-track {
+            background: #e0e7ee;
+            border-radius: 10px;
+        }
+        .custom-scrollbar::-webkit-scrollbar-thumb {
+            background: #aab2bd;
+            border-radius: 10px;
+        }
+        .custom-scrollbar::-webkit-scrollbar-thumb:hover {
+            background: #9099a6;
+        }
+    </style>
+</head>
+<body class="page-background flex items-center justify-center min-h-screen p-4">
+
+    <!-- Container do celular -->
+    <div class="w-[393px] h-[852px] bg-white rounded-[40px] shadow-2xl overflow-hidden border-8 border-gray-800 flex flex-col">
+        
+        <!-- Tela de IA -->
+        <div id="ai-screen" class="flex flex-col h-full bg-[#f0f2f5]">
+             <!-- Cabeçalho -->
+             <header class="bg-[#72b3a8] text-white p-4 flex justify-between items-center w-full flex-shrink-0">
+                <h1 class="text-xl font-bold">Edu4all</h1>
+                <div class="flex items-center space-x-4">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="text-gray-800"><circle cx="12" cy="12" r="3"></circle><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1 0 2.83 2 2 0 0 1-2.83 0l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-2 2 2 2 0 0 1-2-2v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83 0 2 2 0 0 1 0-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1-2-2 2 2 0 0 1 2-2h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 0-2.83 2 2 0 0 1 2.83 0l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 2-2 2 2 0 0 1 2 2v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 0 2 2 0 0 1 0 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 2 2 2 2 0 0 1-2 2h-.09a1.65 1.65 0 0 0-1.51 1z"></path></svg>
+                    <div class="w-10 h-10 bg-[#e0e0e0] rounded-full flex items-center justify-center">
+                         <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#616161" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path><circle cx="12" cy="7" r="4"></circle></svg>
+                    </div>
+                </div>
+            </header>
+
+            <!-- Conteúdo com scroll -->
+            <main class="flex-grow p-6 text-gray-800 overflow-y-auto custom-scrollbar">
+                <h2 class="text-2xl font-bold">Uso de Inteligência Artificial</h2>
+                <p class="text-sm text-gray-600 mt-2 mb-4 border-b-2 border-gray-300 pb-4">Entenda como e quando usamos inteligência artificial em nossos serviços</p>
+                
+                <div class="p-4 bg-[#c8eeea] rounded-lg text-sm text-gray-700 mb-6">
+                    <p>Usamos métricas analisadas por inteligência artificial para calcular sua pontuação nos jogos da plataforma.</p>
+                    <p class="mt-2">Essas métricas são avaliadas de uma a cinco estrelas, sempre com base no seu desempenho — sem usar informações pessoais ou sensíveis.</p>
+                </div>
+
+                <h3 class="font-semibold text-center mb-4">As métricas avaliadas e os dados usados são:</h3>
+
+                <div class="space-y-3">
+                    <div class="flex items-center p-4 bg-[#e0e7ee] rounded-lg">
+                        <div class="mr-4 text-blue-600">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><circle cx="12" cy="12" r="6"></circle><circle cx="12" cy="12" r="2"></circle></svg>
+                        </div>
+                        <div>
+                            <h4 class="font-bold">Precisão</h4>
+                            <p class="text-sm text-gray-600">Avaliado pelo número de acertos</p>
+                        </div>
+                    </div>
+                    <div class="flex items-center p-4 bg-[#e0e7ee] rounded-lg">
+                        <div class="mr-4 text-yellow-500">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"></polygon></svg>
+                        </div>
+                        <div>
+                            <h4 class="font-bold">Agilidade</h4>
+                            <p class="text-sm text-gray-600">Tempo de resposta</p>
+                        </div>
+                    </div>
+                    <div class="flex items-center p-4 bg-[#e0e7ee] rounded-lg">
+                         <div class="mr-4 text-purple-600">
+                             <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2C6.5 2 2 6.5 2 12s4.5 10 10 10 10-4.5 10-10S17.5 2 12 2z"></path><path d="m10 15-4-4 1.5-1.5L10 12l4.5-4.5L16 9z"></path></svg>
+                        </div>
+                        <div>
+                            <h4 class="font-bold">Raciocínio Lógico</h4>
+                            <p class="text-sm text-gray-600">Coerência entre respostas</p>
+                        </div>
+                    </div>
+                    <div class="flex items-center p-4 bg-[#e0e7ee] rounded-lg">
+                         <div class="mr-4 text-orange-500">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="1" x2="12" y2="3"></line><line x1="12" y1="21" x2="12" y2="23"></line><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line><line x1="1" y1="12" x2="3" y2="12"></line><line x1="21" y1="12" x2="23" y2="12"></line><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line><circle cx="12" cy="12" r="5"></circle></svg>
+                        </div>
+                        <div>
+                            <h4 class="font-bold">Criatividade</h4>
+                            <p class="text-sm text-gray-600">Variedade de soluções em jogos puzzles</p>
+                        </div>
+                    </div>
+                </div>
+                <p class="text-xs text-center text-gray-500 mt-8">Essas análises são automáticas e servem apenas para apoiar o aprendizado</p>
+
+            </main>
+
+            <!-- Rodapé -->
+            <footer class="bg-white border-t border-gray-200 p-2 flex justify-around items-center w-full flex-shrink-0">
+                <a href="#" class="flex flex-col items-center text-blue-600 w-1/3"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m3 9 9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"></path><polyline points="9 22 9 12 15 12 15 22"></polyline></svg><span class="text-xs font-medium">Home</span></a>
+                <a href="#" class="flex flex-col items-center text-gray-500 w-1/3 hover:text-blue-600"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg><span class="text-xs">Procurar</span></a>
+                <a href="#" class="flex flex-col items-center text-gray-500 w-1/3 hover:text-blue-600"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="3" y1="12" x2="21" y2="12"></line><line x1="3" y1="6" x2="21" y2="6"></line><line x1="3" y1="18" x2="21" y2="18"></line></svg><span class="text-xs">Todos os Jogos</span></a>
+            </footer>
+        </div>
+    </div>
+
+</body>
+</html>
